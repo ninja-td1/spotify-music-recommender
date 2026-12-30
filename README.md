@@ -38,35 +38,8 @@ An end-to-end **content-based music recommendation system** built on the Spotify
 |---|---|
 | ![Correlation Heatmap](plots/03_correlation_heatmap.png) | ![Popularity Trade-Off](plots/09_popularity_reranking_tradeoff.png) |
 
-## 📁 Project Structure
-
-```text
-spotify-music-recommender/
-├── app.py                              # Interactive Streamlit web app
-├── notebookproject.ipynb               # Full executed end-to-end DS notebook
-├── spotify_tracks_clean.parquet        # Cleaned catalog (89,740 unique tracks)
-├── models/
-│   └── recommender_artifacts.joblib    # Fitted scalers, MLB, matrices & eval results
-├── plots/                              # 9 saved EDA & evaluation charts
-├── requirements.txt                    # Dependencies for local & cloud deploy
-├── .gitignore                          # Excludes raw dataset.csv & temp files
-└── README.md
 ```
 
-## 🚀 Run Locally
-
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-## 🌐 Deploy Free from GitHub (Streamlit Community Cloud)
-
-> Note: GitHub Pages only hosts static HTML/CSS/JS. To host this Python/scikit-learn app live from GitHub for free:
-
-1. Push this repository to **GitHub**.
-2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. Click **New app** → select your repository → Branch `main` → Main file path **`app.py`** → **Deploy**.
 
 ## ⚠️ Limitations & Future Work
 
